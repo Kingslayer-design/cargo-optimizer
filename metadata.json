@@ -1,0 +1,6 @@
+{
+  "name": "Cargo Volumetric Optimizer",
+  "description": "An interactive cargo volumetric optimizer that calculates deterministic 3D packing layouts for standard containers and generates print-ready manifests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
